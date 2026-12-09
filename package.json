@@ -5,7 +5,7 @@
   "description": "Editing station: design systems and code-driven video/image production.",
   "scripts": {
     "studio": "remotion studio src/index.ts",
-    "render:demo": "remotion render src/index.ts StudioDemo renders/studio-demo.mp4 --crf=20",
+    "render:demo": "remotion render src/index.ts StudioDemo renders/studio-demo.mp4 --crf=27",
     "render:sheets": "node scripts/render-stills.mjs --sheets renders/boards",
     "typecheck": "tsc --noEmit"
   },
